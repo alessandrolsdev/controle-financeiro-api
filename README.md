@@ -4,8 +4,8 @@
 ![Licença](https://img.shields.io/badge/license-MIT-blue)
 ![Versão](https://img.shields.io/badge/version-3.0.0-orange)
 ![Python](https://img.shields.io/badge/python-3.12-blue)
-![React](https://img.shields.io/badge/react-18.3-blue)
-![FastAPI](https://img.shields.io/badge/FastAPI-0.115-green)
+![React](https://img.shields.io/badge/react-19.1-blue)
+![FastAPI](https://img.shields.io/badge/FastAPI-0.141-green)
 
 O **NOMAD** é uma solução *full-stack* robusta e profissional para gestão financeira pessoal e de pequenas empresas. Desenvolvido com foco em performance, segurança e experiência do usuário, o sistema opera como uma Progressive Web App (PWA), garantindo funcionalidade offline completa e instalação nativa em dispositivos móveis e desktops.
 
@@ -78,9 +78,9 @@ graph LR
 *   **Documentação Automática:** OpenAPI/Swagger integrado
 
 #### Frontend
-*   **Framework:** React 18 com hooks modernos
+*   **Framework:** React 19 com hooks modernos
 *   **Build Tool:** Vite para desenvolvimento rápido e builds otimizados
-*   **Roteamento:** React Router DOM v6 com rotas protegidas
+*   **Roteamento:** React Router v7 com rotas protegidas
 *   **Estado Global:** React Context API para gerenciamento de autenticação e tema
 *   **Gráficos:** Recharts para visualizações interativas
 *   **PWA:** Service Worker para funcionalidade offline completa
@@ -170,8 +170,8 @@ graph LR
 
 ### Pré-requisitos
 
-- Python 3.10 ou superior
-- Node.js 18 ou superior
+- Python 3.12 ou superior
+- Node.js 20.19 ou superior
 - Git
 
 ### Configuração segura de ambiente local
@@ -393,7 +393,7 @@ Contribuições são bem-vindas! Para contribuir:
 
 ## 📄 Licença
 
-Este projeto está licenciado sob a licença MIT. Consulte o arquivo [LICENSE](LICENSE) para mais detalhes.
+Este projeto está licenciado sob a licença MIT. O arquivo de licença ainda não foi incluído no repositório.
 
 ---
 
