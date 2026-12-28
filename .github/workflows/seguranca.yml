@@ -9,7 +9,7 @@ name: Segurança e Testes
 
 on:
   push:
-    branches: [main, "claude/**"]
+    branches: [main, "docs/**", "feat/**", "fix/**", "chore/**"]
   pull_request:
     branches: [main]
   schedule:
